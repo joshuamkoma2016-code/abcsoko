@@ -65,18 +65,10 @@ footer{text-align:center;color:#87938d;font-size:11px;padding-top:18px}
 </main>
 <script>
 const books = [{"title":"Bedtime Is Fun Time","url":"/books/bedtime-is-fun-time/","resources":[]}];
-function normalizeBookTitle(value){
- return String(value ?? "")
-  .normalize("NFKC")
-  .replace(/[\u200B-\u200D\uFEFF]/g,"")
-  .trim()
-  .replace(/\s+/g," ")
-  .toLowerCase();
-}
 function exactBook(value){
- const entered=normalizeBookTitle(value);
+ const entered=String(value || "").trim().toLowerCase();
  if(!entered) return undefined;
- return books.find(book=>normalizeBookTitle(book.title)===entered);
+ return books.find(book=>String(book.title).trim().toLowerCase()===entered);
 }
 document.getElementById("explore-form").addEventListener("submit",event=>{
  event.preventDefault();
@@ -84,7 +76,7 @@ document.getElementById("explore-form").addEventListener("submit",event=>{
  const message=document.getElementById("explore-message");
  message.className="message";
  if(!book){message.textContent="Book not found. Please enter the correct book title.";return;}
- window.location.assign(new URL(book.url, window.location.origin).href);
+ window.location.href="https://abcsoko.com"+book.url;
 });
 document.getElementById("resources-form").addEventListener("submit",event=>{
  event.preventDefault();
