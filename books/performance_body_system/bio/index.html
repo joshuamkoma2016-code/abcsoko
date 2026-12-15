@@ -28,6 +28,12 @@ button:hover,.primary:hover{background:var(--green2)}
 .social-note{color:var(--muted);font-size:13px;margin:0}
 footer{text-align:center;color:#87938d;font-size:11px;padding-top:18px}
 @media(max-width:420px){section{padding:18px}form button{width:100%}}
+
+.social-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.social-link{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 15px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--green2);font-size:14px;font-weight:700;text-decoration:none;transition:background .15s ease,border-color .15s ease,transform .15s ease}
+.social-link:hover{background:#eef6f1;border-color:#a8c9b7;transform:translateY(-1px)}
+.social-link span{color:var(--green);font-size:17px}
+@media(max-width:420px){.social-links{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -58,7 +64,17 @@ footer{text-align:center;color:#87938d;font-size:11px;padding-top:18px}
 
 <section aria-labelledby="social-title">
 <h2 id="social-title"><span class="number">03</span>FOLLOW US ON SOCIAL MEDIA</h2>
-<p class="social-note">Our social media links will be published here.</p>
+<div class="social-links" aria-label="Performance Body System social media profiles">
+<a class="social-link" href="https://web.facebook.com/performancebodysys/" target="_blank" rel="noopener noreferrer">Facebook<span aria-hidden="true">↗</span></a>
+<a class="social-link" href="https://www.instagram.com/performancebodysys/" target="_blank" rel="noopener noreferrer">Instagram<span aria-hidden="true">↗</span></a>
+<a class="social-link" href="https://www.threads.com/@performancebodysys" target="_blank" rel="noopener noreferrer">Threads<span aria-hidden="true">↗</span></a>
+<a class="social-link" href="https://www.tiktok.com/@performancebodysys?lang=en" target="_blank" rel="noopener noreferrer">TikTok<span aria-hidden="true">↗</span></a>
+<a class="social-link" href="https://www.pinterest.com/performancebodysys/_pins/" target="_blank" rel="noopener noreferrer">Pinterest<span aria-hidden="true">↗</span></a>
+<a class="social-link" href="https://substack.com/@performancebodysys" target="_blank" rel="noopener noreferrer">Substack<span aria-hidden="true">↗</span></a>
+<a class="social-link" href="http://www.youtube.com/@performancebodysys" target="_blank" rel="noopener noreferrer">YouTube<span aria-hidden="true">↗</span></a>
+<a class="social-link" href="https://bsky.app/profile/performancebodysys.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky<span aria-hidden="true">↗</span></a>
+<a class="social-link" href="https://mastodon.social/@performancebodysys" target="_blank" rel="noopener noreferrer">Mastodon<span aria-hidden="true">↗</span></a>
+</div>
 </section>
 
 <footer>PERFORMANCE BODY SYSTEM · ABC SOKO</footer>
