@@ -65,14 +65,26 @@ footer{text-align:center;color:#87938d;font-size:11px;padding-top:18px}
 </main>
 <script>
 const books = [{"title":"Bedtime Is Fun Time","url":"/books/bedtime-is-fun-time/","resources":[]}];
-function exactBook(value){const normalize=title=>title.trim().replace(/\s+/g," ").toLocaleLowerCase();return books.find(book=>normalize(book.title)===normalize(value));}
+function normalizeBookTitle(value){
+ return String(value ?? "")
+  .normalize("NFKC")
+  .replace(/[\\u200B-\\u200D\\uFEFF]/g,"")
+  .trim()
+  .replace(/\\s+/g," ")
+  .toLowerCase();
+}
+function exactBook(value){
+ const entered=normalizeBookTitle(value);
+ if(!entered) return undefined;
+ return books.find(book=>normalizeBookTitle(book.title)===entered);
+}
 document.getElementById("explore-form").addEventListener("submit",event=>{
  event.preventDefault();
  const book=exactBook(document.getElementById("explore-input").value);
  const message=document.getElementById("explore-message");
  message.className="message";
  if(!book){message.textContent="Book not found. Please enter the correct book title.";return;}
- window.location.href=book.url;
+ window.location.assign(new URL(book.url, window.location.origin).href);
 });
 document.getElementById("resources-form").addEventListener("submit",event=>{
  event.preventDefault();
