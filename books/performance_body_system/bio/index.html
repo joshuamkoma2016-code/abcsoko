@@ -68,9 +68,9 @@ const books = [{"title":"Bedtime Is Fun Time","url":"/books/bedtime-is-fun-time/
 function normalizeBookTitle(value){
  return String(value ?? "")
   .normalize("NFKC")
-  .replace(/[\\u200B-\\u200D\\uFEFF]/g,"")
+  .replace(/[\u200B-\u200D\uFEFF]/g,"")
   .trim()
-  .replace(/\\s+/g," ")
+  .replace(/\s+/g," ")
   .toLowerCase();
 }
 function exactBook(value){
