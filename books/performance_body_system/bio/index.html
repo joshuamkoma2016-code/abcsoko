@@ -35,13 +35,15 @@ footer{text-align:center;color:#87938d;font-size:11px;padding-top:18px}
 .social-link span{color:var(--green);font-size:17px}
 @media(max-width:420px){.social-links{grid-template-columns:1fr}}
 
-.social-details>summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;font-size:17px;font-weight:800;letter-spacing:.025em;color:var(--ink);min-height:32px}
-.social-details>summary::-webkit-details-marker{display:none}
-.social-details>summary:focus-visible{outline:3px solid #176b4b55;outline-offset:5px;border-radius:6px}
-.social-details .toggle-mark{margin-left:auto;display:grid;place-items:center;width:29px;height:29px;border-radius:50%;background:#eaf3ee;color:var(--green);font-size:21px;font-weight:500;line-height:1;flex:0 0 29px}
-.social-details[open] .toggle-mark{font-size:0}
-.social-details[open] .toggle-mark:before{content:"−";font-size:22px}
-.social-details .social-links{margin-top:16px}
+.social-toggle{width:100%;display:flex;align-items:center;gap:10px;text-align:left;background:transparent;color:var(--ink);padding:0;border:0;border-radius:8px;font:800 17px/1.35 Arial,Helvetica,sans-serif;letter-spacing:.025em;cursor:pointer}
+.social-toggle:hover{background:#f1f7f3;color:var(--green2)}
+.social-toggle:focus-visible{outline:3px solid #176b4b55;outline-offset:5px}
+.social-toggle .number{flex:0 0 29px}
+.social-toggle .toggle-mark{margin-left:auto;display:grid;place-items:center;width:29px;height:29px;border-radius:50%;background:#eaf3ee;color:var(--green);font-size:21px;font-weight:500;line-height:1;flex:0 0 29px}
+.social-toggle[aria-expanded="true"] .toggle-mark{font-size:0}
+.social-toggle[aria-expanded="true"] .toggle-mark:before{content:"−";font-size:22px}
+.social-links{margin-top:16px}
+.social-links[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -71,21 +73,21 @@ footer{text-align:center;color:#87938d;font-size:11px;padding-top:18px}
 </section>
 
 <section aria-label="Follow Performance Body System on social media">
-<details class="social-details">
-<summary><span class="number">03</span><span>FOLLOW US ON SOCIAL MEDIA</span><span class="toggle-mark" aria-hidden="true">+</span></summary>
-<div class="social-links" aria-label="Performance Body System social media profiles">
+<button class="social-toggle" id="social-toggle" type="button" aria-expanded="false" aria-controls="social-links">
+<span class="number">03</span><span>FOLLOW US ON SOCIAL MEDIA</span><span class="toggle-mark" aria-hidden="true">+</span>
+</button>
+<div class="social-links" id="social-links" aria-label="Performance Body System social media profiles" hidden>
 <a class="social-link" href="https://web.facebook.com/performancebodysys/" target="_blank" rel="noopener noreferrer">Facebook<span aria-hidden="true">↗</span></a>
 <a class="social-link" href="https://www.instagram.com/performancebodysys/" target="_blank" rel="noopener noreferrer">Instagram<span aria-hidden="true">↗</span></a>
 <a class="social-link" href="https://www.threads.com/@performancebodysys" target="_blank" rel="noopener noreferrer">Threads<span aria-hidden="true">↗</span></a>
 <a class="social-link" href="https://www.tiktok.com/@performancebodysys?lang=en" target="_blank" rel="noopener noreferrer">TikTok<span aria-hidden="true">↗</span></a>
 <a class="social-link" href="https://www.pinterest.com/performancebodysys/_pins/" target="_blank" rel="noopener noreferrer">Pinterest<span aria-hidden="true">↗</span></a>
 <a class="social-link" href="https://substack.com/@performancebodysys" target="_blank" rel="noopener noreferrer">Substack<span aria-hidden="true">↗</span></a>
-<a class="social-link" href="http://www.youtube.com/@performancebodysys" target="_blank" rel="noopener noreferrer">YouTube<span aria-hidden="true">↗</span></a>
+<a class="social-link" href="https://www.youtube.com/@performancebodysys" target="_blank" rel="noopener noreferrer">YouTube<span aria-hidden="true">↗</span></a>
 <a class="social-link" href="https://bsky.app/profile/performancebodysys.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky<span aria-hidden="true">↗</span></a>
 <a class="social-link" href="https://mastodon.social/@performancebodysys" target="_blank" rel="noopener noreferrer">Mastodon<span aria-hidden="true">↗</span></a>
 <a class="social-link" href="https://performancebodysys.blogspot.com/" target="_blank" rel="noopener noreferrer">Blogs<span aria-hidden="true">↗</span></a>
 </div>
-</details>
 </section>
 
 <footer>PERFORMANCE BODY SYSTEM · ABC SOKO</footer>
@@ -118,6 +120,15 @@ document.getElementById("resources-form").addEventListener("submit",event=>{
  book.resources.forEach(resource=>{const link=document.createElement("a");link.href=resource.url;link.textContent=resource.title;link.className="primary";link.style.margin="8px 8px 0 0";link.target="_blank";link.rel="noopener";list.appendChild(link);});
  message.after(list);
 });
+const socialToggle=document.getElementById("social-toggle");
+const socialLinks=document.getElementById("social-links");
+if(socialToggle&&socialLinks){
+ socialToggle.addEventListener("click",()=>{
+  const isExpanded=socialToggle.getAttribute("aria-expanded")==="true";
+  socialToggle.setAttribute("aria-expanded",String(!isExpanded));
+  socialLinks.hidden=isExpanded;
+ });
+}
 </script>
 </body>
 </html>
