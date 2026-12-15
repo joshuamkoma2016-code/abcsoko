@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Performance Body System — explore books, access free book resources and follow our social media channels.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://abcsoko.com/books/performance_body_system/bio/">
+<title>Performance Body System | ABC Soko</title>
+<style>
+:root{color-scheme:light;--ink:#17231f;--muted:#64736d;--green:#176b4b;--green2:#0c4e38;--gold:#e5b84c;--line:#e4ebe7;--paper:#f5f8f6}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif}
+main{width:min(100% - 32px,620px);margin:0 auto;padding:38px 0 54px}
+header{text-align:center;padding:18px 12px 28px}
+.brand{font-size:clamp(25px,6vw,35px);font-weight:900;letter-spacing:.045em;color:var(--green2);margin:0}
+.subbrand{margin:5px 0 0;color:var(--muted);font-size:12px;letter-spacing:.19em;font-weight:700}
+.intro{margin:18px auto 0;max-width:430px;color:var(--muted);font-size:14px}
+section{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin:14px 0;box-shadow:0 7px 24px #173c2b0a}
+.number{display:inline-grid;place-items:center;width:29px;height:29px;border-radius:50%;background:#eaf3ee;color:var(--green);font-size:12px;font-weight:800;margin-right:8px}
+h2{display:flex;align-items:center;font-size:17px;letter-spacing:.025em;margin:0 0 15px}
+form{display:flex;gap:9px;flex-wrap:wrap}
+input{flex:1 1 220px;min-width:0;padding:13px 14px;border:1px solid #cbd8d1;border-radius:9px;font:inherit;font-size:15px;outline:none}
+input:focus{border-color:var(--green);box-shadow:0 0 0 3px #176b4b18}
+button,.primary{border:0;border-radius:9px;background:var(--green);color:white;padding:13px 18px;font:700 14px Arial,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.primary:hover{background:var(--green2)}
+.message{min-height:22px;margin:11px 0 0;color:#a33b32;font-size:13px}
+.message.success{color:var(--green2)}
+.social-note{color:var(--muted);font-size:13px;margin:0}
+footer{text-align:center;color:#87938d;font-size:11px;padding-top:18px}
+@media(max-width:420px){section{padding:18px}form button{width:100%}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="brand">PERFORMANCE BODY SYSTEM</p>
+<p class="subbrand">STORE 002 · HEALTH</p>
+<p class="intro">Explore our book, access its free resources and connect with us on social media.</p>
+</header>
+
+<section aria-labelledby="explore-title">
+<h2 id="explore-title"><span class="number">01</span>EXPLORE THE BOOK</h2>
+<form id="explore-form" novalidate>
+<input id="explore-input" type="text" autocomplete="off" spellcheck="false" aria-label="Enter the exact book title" placeholder="Enter exact book title">
+<button type="submit">Continue</button>
+</form>
+<p class="message" id="explore-message" role="status" aria-live="polite"></p>
+</section>
+
+<section aria-labelledby="resources-title">
+<h2 id="resources-title"><span class="number">02</span>GET YOUR FREE BOOK RESOURCES</h2>
+<form id="resources-form" novalidate>
+<input id="resources-input" type="text" autocomplete="off" spellcheck="false" aria-label="Enter the exact book title" placeholder="Enter exact book title">
+<button type="submit">Continue</button>
+</form>
+<p class="message" id="resources-message" role="status" aria-live="polite"></p>
+</section>
+
+<section aria-labelledby="social-title">
+<h2 id="social-title"><span class="number">03</span>FOLLOW US ON SOCIAL MEDIA</h2>
+<p class="social-note">Our social media links will be published here.</p>
+</section>
+
+<footer>PERFORMANCE BODY SYSTEM · ABC SOKO</footer>
+</main>
+<script>
+const books = [{"title":"Bedtime Is Fun Time","url":"/books/bedtime-is-fun-time/","resources":[]}];
+function exactBook(value){return books.find(book=>book.title===value.trim());}
+document.getElementById("explore-form").addEventListener("submit",event=>{
+ event.preventDefault();
+ const book=exactBook(document.getElementById("explore-input").value);
+ const message=document.getElementById("explore-message");
+ message.className="message";
+ if(!book){message.textContent="Book not found. Please enter the correct book title.";return;}
+ window.location.href=book.url;
+});
+document.getElementById("resources-form").addEventListener("submit",event=>{
+ event.preventDefault();
+ const book=exactBook(document.getElementById("resources-input").value);
+ const message=document.getElementById("resources-message");
+ message.className="message";
+ if(!book){message.textContent="Book not found. Please enter the correct book title.";return;}
+ if(!book.resources.length){message.textContent="Free resources for this book are not available yet.";return;}
+ message.className="message success";
+ message.textContent="Your free resources are ready.";
+ const list=document.createElement("div");
+ book.resources.forEach(resource=>{const link=document.createElement("a");link.href=resource.url;link.textContent=resource.title;link.className="primary";link.style.margin="8px 8px 0 0";link.target="_blank";link.rel="noopener";list.appendChild(link);});
+ message.after(list);
+});
+</script>
+</body>
+</html>
