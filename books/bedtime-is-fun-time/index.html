@@ -86,288 +86,38 @@ section{padding:76px 0}.center{text-align:center}.intro{max-width:790px;margin:0
 .cta{background:var(--green);color:white;text-align:center}.cta h2{color:white}.cta p{max-width:700px;margin:0 auto 22px;color:#e0ebe4}.cta .btn{background:var(--gold);color:var(--green)}.cta .price{display:block;color:#fff;margin:20px}
 footer{text-align:center;padding:28px 0;color:var(--muted);font:13px Arial,sans-serif}
 @media(max-width:760px){.hero{padding:52px 0}.heroGrid,.split{grid-template-columns:1fr;gap:28px}.art{min-height:0;padding:8px 0}.cover-gallery{gap:12px;max-width:480px}.cover-open{border-radius:4px}.author-bio{grid-template-columns:1fr;max-width:520px;gap:18px;text-align:left}.author-photo{width:190px;max-width:75%;height:auto;justify-self:start}.author-bio>p{font-size:16px;line-height:1.75}.author-bio-continuation{padding:20px;font-size:16px;line-height:1.75}.author-bio-divider{margin:22px auto 16px}.cover-viewer{width:96vw;height:92vh;padding:42px 12px 12px;border-radius:10px}.cards{grid-template-columns:1fr}section{padding:56px 0}.nav{font-size:11px}}
-
-/* Seven-stage, full-screen buyer decision journey */
-html{scroll-behavior:smooth;scroll-snap-type:y proximity}
-body{background:#fffaf0}
-.nav{position:relative;z-index:5}
-.nav a{color:var(--green)}
-.decision-page{position:relative;min-height:100svh;display:flex;align-items:center;padding:clamp(76px,9vh,112px) 0 clamp(76px,9vh,104px);scroll-snap-align:start;overflow:hidden}
-.decision-inner{width:min(1080px,90%);margin:0 auto;position:relative;z-index:1}
-.decision-page h1,.decision-page h2{font-family:Georgia,serif;color:var(--green);font-size:clamp(39px,5.3vw,66px);line-height:1.04;letter-spacing:-.04em;margin:16px 0 24px;max-width:900px}
-.decision-page p{font-size:clamp(17px,1.45vw,20px);line-height:1.8}
-.decision-page .decision-lead{font-size:clamp(21px,2vw,27px);line-height:1.5;color:#31594e;max-width:850px}
-.decision-page .kicker{font-size:12px;letter-spacing:.18em;font-weight:800;color:#8b6b35}
-.decision-page .eyebrow{font:700 13px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#55766b}
-.two-col{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);gap:clamp(35px,6vw,82px);align-items:center}
-.decision-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:30px}
-.decision-actions .btn{border-radius:3px;padding:17px 25px}
-.decision-visual{display:flex;align-items:center;justify-content:center}
-.cover-feature{background:#e6efe5;border-radius:48% 48% 18px 18px;padding:34px 28px 28px;min-height:520px;flex-direction:column;box-shadow:inset 0 0 0 1px #d8e5d7}
-.cover-feature img{width:min(78%,330px);max-height:450px;object-fit:contain;filter:drop-shadow(15px 20px 18px #102f2a35)}
-.visual-caption{display:grid;text-align:center;gap:4px;margin-top:15px;color:var(--green)}
-.visual-caption span,.visual-caption small{font:700 10px Arial,sans-serif;letter-spacing:.15em}
-.visual-caption strong{font:700 17px Georgia,serif}
-.page-foot{position:absolute;bottom:22px;left:5%;right:5%;display:flex;justify-content:space-between;color:#71847b;font:700 10px Arial,sans-serif;letter-spacing:.14em}
-.decision-one{background:radial-gradient(circle at 85% 35%,#f8e8bf 0,transparent 34%),linear-gradient(120deg,#f4f7ed,#fffaf0)}
-.decision-two{background:#f0f4ed}
-.problem-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:32px 0}
-.problem-card{background:#fff;border:1px solid #e3e8dd;padding:25px 27px;min-height:180px}
-.problem-card>span{font:700 12px Arial,sans-serif;letter-spacing:.15em;color:#b38b48}
-.problem-card h3{font-size:22px;margin:12px 0 7px}
-.problem-card p{font-size:16px;line-height:1.65;margin:0;color:#5e7069}
-.reflection{display:grid;grid-template-columns:45px 1fr;align-items:center;background:#173e37;color:white;padding:24px 30px;margin:24px 0}
-.reflection-mark{font:64px Georgia,serif;color:#f0c978;line-height:.8}
-.reflection p{font-size:clamp(19px,2vw,25px);line-height:1.5;margin:0;color:white}
-.decision-note{max-width:900px;color:#62746c;font-size:15px!important;line-height:1.7!important}
-.decision-three{background:#fffaf0}
-.resource-list{margin:26px 0}
-.resource-list>div{display:grid;grid-template-columns:42px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid #e4e6db;align-items:start}
-.resource-list b{font:700 13px Arial,sans-serif;color:#a47c3d;padding-top:4px}
-.resource-list span{font-size:17px;line-height:1.6}
-.resource-panel{background:#eaf1e7;padding:30px;text-align:center;border-radius:3px}
-.resource-panel-top{font:700 11px Arial,sans-serif;letter-spacing:.18em;color:#8b6b35;margin-bottom:18px}
-.resource-panel img{width:min(75%,260px);max-height:360px;object-fit:contain;filter:drop-shadow(12px 15px 14px #173e3733)}
-.resource-panel h3{font-size:25px;margin:20px 0 4px}
-.resource-panel p{font-size:16px;line-height:1.5;margin:0 0 15px}
-.resource-panel>span{font:700 10px Arial,sans-serif;letter-spacing:.1em;color:#55766b}
-.decision-four{background:#e9f1e8}
-.journey{margin:32px 0;display:grid;gap:0}
-.journey-step{display:grid;grid-template-columns:62px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid #cfddd0;align-items:start}
-.journey-number{width:48px;height:48px;display:grid;place-items:center;border:1px solid #9eb6a6;border-radius:50%;font:700 13px Arial,sans-serif;color:#31594e}
-.journey-step h3{font-size:21px;margin:0 0 4px}
-.journey-step p{font-size:16px;line-height:1.65;margin:0;color:#536c61}
-.prominent-note{background:#fff;padding:20px 24px;border-left:4px solid #d2aa62}
-.decision-five{background:linear-gradient(120deg,#fffaf0,#f1eadc)}
-.author-stage{display:grid;grid-template-columns:240px 1fr;gap:42px;align-items:center;margin:34px 0}
-.author-photo-stage{width:100%;max-width:240px;height:auto;object-fit:cover;object-position:top;border-radius:3px;box-shadow:14px 16px 0 #e6d8bc}
-.author-name{font:700 27px Georgia,serif;color:var(--green);margin:0 0 8px}
-.author-stage p{margin-top:10px}
-.trust-points{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0}
-.trust-points>div{padding:19px;background:#fff;border-top:3px solid #b99455}
-.trust-points b,.trust-points span{display:block}
-.trust-points b{font:700 15px Arial,sans-serif;color:var(--green);margin-bottom:7px}
-.trust-points span{font-size:14px;line-height:1.6;color:#61736b}
-.decision-six{background:#f0f4ed}
-.value-layout{grid-template-columns:minmax(0,1.15fr) minmax(250px,.75fr)}
-.value-list{padding-left:23px;margin:22px 0}
-.value-list li{padding:9px 0 9px 6px;font-size:17px;line-height:1.6}
-.price-panel{background:#fff;padding:25px 28px;border-left:5px solid #d1aa62;margin-top:28px;max-width:560px}
-.price-panel>span{display:block;font:700 11px Arial,sans-serif;letter-spacing:.16em;color:#71847b}
-.price-panel>strong{display:block;font:700 44px Arial,sans-serif;color:var(--green);margin:6px 0}
-.price-panel>strong small{font-size:16px}
-.price-panel p{font-size:14px;line-height:1.6;color:#63746d}
-.price-panel .btn{border-radius:3px}
-.purchase-cover{background:#dfe9df;padding:32px;display:flex;flex-direction:column}
-.purchase-cover img{width:min(88%,340px);max-height:470px;object-fit:contain;filter:drop-shadow(15px 18px 17px #173e3735)}
-.purchase-caption{text-align:center;display:grid;gap:7px;margin-top:20px;color:var(--green)}
-.purchase-caption b{font:700 13px Arial,sans-serif;letter-spacing:.12em}
-.purchase-caption span{font:17px Georgia,serif}
-.purchase-caption small{font:11px Arial,sans-serif;letter-spacing:.05em}
-.decision-seven{background:radial-gradient(circle at 50% 0,#426c5d,#173e37 65%);color:#fff;text-align:center}
-.decision-seven .decision-inner{max-width:850px}
-.decision-seven h2{color:#fff;margin-left:auto;margin-right:auto}
-.decision-seven .kicker{color:#f0c978}
-.final-overline{font:700 12px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#d7e4dc}
-.final-lead{font-size:clamp(20px,2vw,25px)!important;line-height:1.6!important;color:#eef3ed;max-width:760px;margin:0 auto 28px}
-.final-book{display:grid;grid-template-columns:140px 1fr;gap:28px;align-items:center;text-align:left;max-width:610px;margin:30px auto;padding:22px 28px;background:#fff;color:#20332e}
-.final-book img{width:100%;max-height:205px;object-fit:contain;filter:drop-shadow(7px 8px 7px #173e3730)}
-.final-book h3{font:700 27px Georgia,serif;margin:8px 0}
-.final-book p{font-size:16px;line-height:1.5;margin:0 0 13px}
-.final-book strong{display:block;font:700 24px Arial,sans-serif;color:var(--green);margin-bottom:6px}
-.final-book small{font:11px Arial,sans-serif;color:#64756d}
-.final-book .kicker{font-size:10px}
-.final-assurance{color:#e3eee6;font-size:15px!important;max-width:640px;margin:0 auto 24px}
-.final-btn{background:#f0c978;color:#173e37;border-radius:3px;padding:19px 32px;font-size:14px}
-.final-small{font:12px Arial,sans-serif;color:#c6d8ce;margin-top:14px}
-.back-top{display:inline-block;margin-top:30px;color:#f0c978;text-decoration:none;font:700 11px Arial,sans-serif;letter-spacing:.14em}
-@media(max-width:760px){
- html{scroll-snap-type:y proximity}
- .decision-page{min-height:100svh;padding:76px 0 78px;align-items:center}
- .decision-inner{width:min(100% - 38px,600px)}
- .two-col,.value-layout{grid-template-columns:1fr;gap:28px}
- .decision-page h1,.decision-page h2{font-size:clamp(36px,10vw,48px);margin:13px 0 18px}
- .decision-page p{font-size:17px;line-height:1.7}
- .decision-page .decision-lead{font-size:21px;line-height:1.5}
- .cover-feature{min-height:0;padding:25px;border-radius:45% 45% 12px 12px}
- .cover-feature img{width:min(66%,250px);max-height:300px}
- .problem-grid{grid-template-columns:1fr;gap:12px;margin:22px 0}
- .problem-card{min-height:0;padding:20px}
- .problem-card p,.journey-step p{font-size:15px}
- .reflection{padding:19px;grid-template-columns:32px 1fr}
- .reflection-mark{font-size:48px}
- .reflection p{font-size:19px}
- .resource-panel{padding:24px}
- .resource-panel img{width:min(62%,230px);max-height:290px}
- .journey-step{grid-template-columns:46px 1fr;gap:13px;padding:15px 0}
- .journey-number{width:38px;height:38px}
- .journey-step h3{font-size:18px}
- .author-stage{grid-template-columns:1fr;gap:24px;margin:24px 0}
- .author-photo-stage{max-width:175px}
- .trust-points{grid-template-columns:1fr;gap:10px}
- .trust-points>div{padding:16px}
- .purchase-cover{padding:24px}
- .purchase-cover img{width:min(65%,250px);max-height:300px}
- .final-book{grid-template-columns:105px 1fr;gap:18px;padding:17px;margin:24px auto}
- .final-book h3{font-size:22px}
- .final-book p{font-size:14px}
- .final-book strong{font-size:21px}
- .decision-actions .btn{width:100%;text-align:center}
- .page-foot{bottom:14px;font-size:9px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
 </style>
 </head>
 <body>
-<header class="wrap nav"><div>BEDTIME IS FUN TIME</div><nav><a href="#stage3">THE BOOK</a> &nbsp; · &nbsp; <a href="#stage7">GET THE BOOK</a></nav></header>
+<header class="wrap nav"><div>BEDTIME IS FUN TIME</div><nav><a href="#inside">INSIDE THE BOOK</a> &nbsp; · &nbsp; <a href="#purchase">GET THE BOOK</a></nav></header>
 <main>
-<section class="decision-page decision-one" id="stage1">
-  <div class="decision-inner two-col">
-    <div class="decision-copy">
-      <div class="kicker">01 / FIND THE RIGHT GUIDE</div>
-      <p class="eyebrow">For parents and caregivers thinking about children’s bedtime habits</p>
-      <h1>Am I in the right place?</h1>
-      <p class="decision-lead">If bedtime has become a part of family life that needs more thought, patience or consistency, this page introduces a book written around that everyday experience.</p>
-      <p><em>Bedtime Is Fun Time</em> by Joshua Mkoma is <strong>A Beginner’s Guide to Building Good Sleep Habits</strong>. It explores children’s sleep habits, bedtime routines, common challenges and practical ways families can approach everyday bedtime experiences.</p>
-      <p>This is a guide for readers who want to understand the habits around bedtime—not a promise of instant results, a strict schedule, or a claim that every family’s circumstances are the same.</p>
-      <div class="decision-actions"><a class="btn" href="#stage2">CONTINUE THE JOURNEY</a><span class="price">$9.99 USD</span></div>
-    </div>
-    <div class="decision-visual cover-feature">
-      <img src="/books/bedtime-is-fun-time/assets/front-cover.webp" alt="Bedtime Is Fun Time book cover by Joshua Mkoma">
-      <div class="visual-caption"><span>BUILDING GOOD SLEEP HABITS</span><strong>Volume 1</strong><small>By Joshua Mkoma</small></div>
-    </div>
+<section class="hero"><div class="wrap heroGrid">
+<div><div class="kicker">A practical guide for parents and caregivers</div><h1>How to Build Good Sleep Habits for Children</h1><h2 class="book-title">Bedtime Is Fun Time</h2><p class="subtitle">A Beginner's Guide to Building Good Sleep Habits</p>
+<p class="lead">Understand children’s sleep habits, recognise common bedtime challenges and explore practical ways to build consistent bedtime routines. This beginner-friendly guide considers the realities of family life, caregiver support and the small everyday habits that shape a child’s bedtime experience.</p>
+<div class="actions"><a class="btn" href="#purchase">GET YOUR COPY</a><span class="price">$9.99 USD</span></div></div>
+<div class="art">
+  <div class="cover-gallery" aria-label="Book front and back covers">
+    <figure class="cover-figure">
+      <button class="cover-open" type="button" data-cover-view="/books/bedtime-is-fun-time/assets/front-cover.webp" data-cover-alt="Front cover of Bedtime Is Fun Time by Joshua Mkoma" aria-label="Enlarge front cover">
+        <img class="cover-img" src="/books/bedtime-is-fun-time/assets/front-cover.webp" alt="Front cover of Bedtime Is Fun Time by Joshua Mkoma" title="Click to enlarge front cover">
+      </button>
+      <figcaption>Front cover</figcaption>
+    </figure>
+    <figure class="cover-figure">
+      <button class="cover-open" type="button" data-cover-view="/books/bedtime-is-fun-time/assets/back-cover.webp" data-cover-alt="Back cover of Bedtime Is Fun Time by Joshua Mkoma" aria-label="Enlarge back cover">
+        <img class="cover-img" src="/books/bedtime-is-fun-time/assets/back-cover.webp" alt="Back cover of Bedtime Is Fun Time by Joshua Mkoma" title="Click to enlarge back cover">
+      </button>
+      <figcaption>Back cover</figcaption>
+    </figure>
   </div>
-  <div class="page-foot"><span>BEDTIME IS FUN TIME</span><span>01 — 07</span></div>
-</section>
-
-<section class="decision-page decision-two" id="stage2">
-  <div class="decision-inner">
-    <div class="kicker">02 / RECOGNISE THE REAL-LIFE CHALLENGE</div>
-    <h2>Does this page understand my problem?</h2>
-    <p class="decision-lead">Bedtime is not just a time on the clock. It is part of a family’s everyday rhythm—and that rhythm can be affected by many ordinary circumstances.</p>
-    <div class="problem-grid">
-      <article class="problem-card"><span>01</span><h3>Routines are difficult to maintain</h3><p>Some evenings follow a familiar pattern; other evenings are disrupted by changing schedules, busy days or competing family needs.</p></article>
-      <article class="problem-card"><span>02</span><h3>Bedtime does not always go as planned</h3><p>Children may resist transitions, need reassurance or find it difficult to settle into the next part of the evening.</p></article>
-      <article class="problem-card"><span>03</span><h3>Caregivers may approach bedtime differently</h3><p>When adults share responsibilities, different expectations and routines can make consistency harder to establish.</p></article>
-      <article class="problem-card"><span>04</span><h3>Family life keeps changing</h3><p>Weekends, holidays, school demands, multiple children and changing circumstances can all affect familiar habits.</p></article>
-    </div>
-    <div class="reflection"><span class="reflection-mark">“</span><p>You do not need a perfect household to think carefully about bedtime. You need ideas that recognise the realities of everyday family life.</p></div>
-    <p class="decision-note">This book discusses these kinds of everyday situations without suggesting that every child or family experiences bedtime in the same way.</p>
-    <div class="decision-actions"><a class="btn" href="#stage3">SEE THE RESOURCE</a></div>
-  </div>
-  <div class="page-foot"><span>UNDERSTANDING THE CHALLENGE</span><span>02 — 07</span></div>
-</section>
-
-<section class="decision-page decision-three" id="stage3">
-  <div class="decision-inner two-col">
-    <div class="decision-copy">
-      <div class="kicker">03 / DISCOVER THE RESOURCE</div>
-      <h2>Is there a relevant resource?</h2>
-      <p class="decision-lead">Yes. <em>Bedtime Is Fun Time</em> is a beginner-friendly book focused on building good sleep habits in everyday family life.</p>
-      <p>Rather than presenting bedtime as one isolated event, the book looks at the habits, routines, relationships and surroundings that shape a child’s experience of the evening.</p>
-      <div class="resource-list">
-        <div><b>01</b><span>Understanding why sleep habits matter in children’s everyday lives.</span></div>
-        <div><b>02</b><span>Recognising bedtime challenges and patterns that may become unhelpful.</span></div>
-        <div><b>03</b><span>Exploring practical routines, simple activities and gradual steps.</span></div>
-        <div><b>04</b><span>Considering the roles of parents, caregivers, home, school and community.</span></div>
-      </div>
-      <p>The book is Volume 1 of the <strong>Building Good Sleep Habits</strong> series by Joshua Mkoma.</p>
-      <div class="decision-actions"><a class="btn" href="https://payhip.com/b/S29Fd">VIEW THE BOOK ON PAYHIP</a></div>
-    </div>
-    <aside class="resource-panel">
-      <div class="resource-panel-top">THE BOOK</div>
-      <img src="/books/bedtime-is-fun-time/assets/front-cover.webp" alt="Front cover of Bedtime Is Fun Time">
-      <h3>Bedtime Is Fun Time</h3>
-      <p>A Beginner’s Guide to Building Good Sleep Habits</p>
-      <span>JOSHUA MKOMA · VOLUME 1</span>
-    </aside>
-  </div>
-  <div class="page-foot"><span>A RESOURCE FOR EVERYDAY FAMILY LIFE</span><span>03 — 07</span></div>
-</section>
-
-<section class="decision-page decision-four" id="stage4">
-  <div class="decision-inner">
-    <div class="kicker">04 / CONNECT THE BOOK TO PRACTICAL LIFE</div>
-    <h2>Can this book help me?</h2>
-    <p class="decision-lead">The book can give you a structured way to think about children’s sleep habits and the everyday choices surrounding bedtime. Its focus is practical understanding—not a one-size-fits-all formula.</p>
-    <div class="journey">
-      <div class="journey-step"><span class="journey-number">01</span><div><h3>Understand the foundations</h3><p>Explore why sleep habits matter and how repeated daily patterns can influence a child’s bedtime experience.</p></div></div>
-      <div class="journey-step"><span class="journey-number">02</span><div><h3>Notice patterns and challenges</h3><p>Think about bedtime resistance, inconsistent routines, helpful habits and patterns that may need to be reconsidered.</p></div></div>
-      <div class="journey-step"><span class="journey-number">03</span><div><h3>Consider practical approaches</h3><p>Explore evening routines, quiet games and activities, simple steps and ways to make routines more manageable.</p></div></div>
-      <div class="journey-step"><span class="journey-number">04</span><div><h3>Bring the people around a child into the picture</h3><p>Consider caregiver coordination, family circumstances, home and school consistency, and supportive community conversations.</p></div></div>
-      <div class="journey-step"><span class="journey-number">05</span><div><h3>Think about sustainable habits</h3><p>Reflect on how small, realistic adjustments can become part of everyday family life over time.</p></div></div>
-    </div>
-    <div class="decision-note prominent-note">The value of the book is in the ideas and practical perspectives it explores. Every family will need to consider its own circumstances and decide what is appropriate.</div>
-    <div class="decision-actions"><a class="btn" href="#stage5">MEET THE AUTHOR</a></div>
-  </div>
-  <div class="page-foot"><span>FROM UNDERSTANDING TO PRACTICAL THINKING</span><span>04 — 07</span></div>
-</section>
-
-<section class="decision-page decision-five" id="stage5">
-  <div class="decision-inner">
-    <div class="kicker">05 / AUTHOR AND APPROACH</div>
-    <h2>Why should I trust this book?</h2>
-    <div class="author-stage">
-      <img class="author-photo-stage" src="/books/bedtime-is-fun-time/assets/joshua-mkoma.webp" alt="Portrait of author Joshua Mkoma">
-      <div>
-        <p class="author-name">Joshua Mkoma</p>
-        <p class="decision-lead">A writer focused on making practical knowledge understandable and useful.</p>
-        <p>Joshua Mkoma writes for readers who want practical knowledge made understandable and useful. His work focuses on family dynamics, everyday routines, and the small daily choices that shape a household. He approaches the subject of sleep with the belief that clear principles and gentle consistency matter far more than strict rules, and he writes in the knowledge that new habits become achievable when they are explained clearly and connected to the situations families actually face.</p>
-      </div>
-    </div>
-    <div class="trust-points">
-      <div><b>Clear subject</b><span>The book identifies its focus: children’s sleep habits and bedtime routines.</span></div>
-      <div><b>Defined audience</b><span>It is presented for parents and caregivers seeking beginner-friendly guidance.</span></div>
-      <div><b>Honest expectations</b><span>This page makes no invented claims about awards, endorsements, clinical credentials, reviews or guaranteed outcomes.</span></div>
-    </div>
-    <p class="decision-note">You can review the book’s title, description and purchase information before deciding whether it is right for you.</p>
-    <div class="decision-actions"><a class="btn" href="#stage6">REVIEW THE BOOK DETAILS</a></div>
-  </div>
-  <div class="page-foot"><span>ABOUT THE AUTHOR</span><span>05 — 07</span></div>
-</section>
-
-<section class="decision-page decision-six" id="stage6">
-  <div class="decision-inner two-col value-layout">
-    <div class="decision-copy">
-      <div class="kicker">06 / CONSIDER THE VALUE</div>
-      <h2>Is the book worth purchasing?</h2>
-      <p class="decision-lead">That decision depends on whether the subject, approach and contents match what you are looking for.</p>
-      <p>Before purchasing, consider what this book brings together:</p>
-      <ul class="value-list">
-        <li>A beginner-friendly introduction to building good sleep habits.</li>
-        <li>Discussion of children’s bedtime routines and common challenges.</li>
-        <li>Practical perspectives on routines, quiet activities and everyday family situations.</li>
-        <li>Consideration of parents, caregivers, home, school and community support.</li>
-        <li>A place within the Building Good Sleep Habits series — Volume 1.</li>
-      </ul>
-      <div class="price-panel"><span>BOOK PRICE</span><strong>$9.99 <small>USD</small></strong><p>Review the product details and complete your purchase on the official Payhip page.</p><a class="btn" href="https://payhip.com/b/S29Fd">REVIEW THE $9.99 BOOK</a></div>
-    </div>
-    <div class="decision-visual purchase-cover">
-      <img src="/books/bedtime-is-fun-time/assets/front-cover.webp" alt="Bedtime Is Fun Time by Joshua Mkoma book cover">
-      <div class="purchase-caption"><b>BEDTIME IS FUN TIME</b><span>A Beginner’s Guide to Building Good Sleep Habits</span><small>Joshua Mkoma · Building Good Sleep Habits — Volume 1</small></div>
-    </div>
-  </div>
-  <div class="page-foot"><span>BOOK VALUE AND PURCHASE INFORMATION</span><span>06 — 07</span></div>
-</section>
-
-<section class="decision-page decision-seven" id="stage7">
-  <div class="decision-inner final-inner">
-    <div class="kicker">07 / YOUR NEXT STEP</div>
-    <p class="final-overline">You have explored the subject, the book and its author.</p>
-    <h2>What should I do next?</h2>
-    <p class="final-lead">If <em>Bedtime Is Fun Time</em> is relevant to the questions you have about children’s sleep habits and everyday bedtime routines, take a moment to review the official product page.</p>
-    <div class="final-book">
-      <img src="/books/bedtime-is-fun-time/assets/front-cover.webp" alt="Bedtime Is Fun Time book cover">
-      <div><span class="kicker">BY JOSHUA MKOMA</span><h3>Bedtime Is Fun Time</h3><p>A Beginner’s Guide to Building Good Sleep Habits</p><strong>$9.99 USD</strong><small>Building Good Sleep Habits — Volume 1</small></div>
-    </div>
-    <p class="final-assurance">The Payhip page is where you can review the product information and proceed with the purchase if you decide it is right for you.</p>
-    <a class="btn final-btn" href="https://payhip.com/b/S29Fd">PURCHASE THE BOOK — $9.99</a>
-    <p class="final-small">Purchase and checkout are handled on the official Payhip product page.</p>
-    <a class="back-top" href="#stage1">RETURN TO THE BEGINNING ↑</a>
-  </div>
-  <div class="page-foot"><span>BEDTIME IS FUN TIME · JOSHUA MKOMA</span><span>07 — 07</span></div>
-</section>
+</div>
+</div></section>
+<section><div class="wrap center"><div class="kicker">Book information</div><h2>Bedtime Is Fun Time</h2><p class="intro">A Beginner's Guide to Building Good Sleep Habits by Joshua Mkoma.</p><div class="cards"><article class="card"><div class="symbol">📖</div><h3>Book title</h3><p>Bedtime Is Fun Time</p></article><article class="card"><div class="symbol">✍️</div><h3>Author</h3><p>Joshua Mkoma</p></article><article class="card"><div class="symbol">📚</div><h3>Series</h3><p>Building Good Sleep Habits — Volume 1</p></article></div></div></section>
+<section class="soft" id="inside"><div class="wrap center"><div class="kicker">About this publication</div><h2>A Beginner's Guide to Building Good Sleep Habits</h2><p class="intro">This book is part of the Building Good Sleep Habits series by Joshua Mkoma. It explores why sleep habits matter, how bedtime routines develop, common challenges and routine drift, practical approaches, caregiver support, real-life family routines, home and school consistency, quiet games and activities, community support and sustainable everyday habits. This page provides publication information and access to the official purchase page; it does not reproduce the book’s manuscript.</p></div></section>
+<section><div class="wrap center"><div class="kicker">Publication details</div><h2>For Parents and Caregivers</h2><p class="intro">Bedtime Is Fun Time is a beginner-level book in the Building Good Sleep Habits series. It is an educational publication by Joshua Mkoma.</p><p style="color:var(--muted)">This publication is educational and is not a substitute for professional advice about health concerns.</p></div></section>
+<section class="soft"><div class="wrap center"><div class="kicker">About the author</div><h2>Joshua Mkoma</h2><div class="author-bio"><img class="author-photo" src="/books/bedtime-is-fun-time/assets/joshua-mkoma.webp" alt="Portrait of author Joshua Mkoma"><p>Joshua Mkoma writes for readers who want practical knowledge made understandable and useful. His work focuses on family dynamics, everyday routines, and the small daily choices that shape a household. He approaches the subject of sleep with the belief that clear principles and gentle consistency matter far more than strict rules, and he writes in the knowledge that new habits become achievable when they are explained clearly and connected to the situations families actually face. His work is rooted in the conviction that even the smallest positive changes at home can create lasting calm.</p></div><hr class="author-bio-divider"><p class="author-bio-continuation">His writing approach reflects a deep respect for the daily realities of parenting. He understands that caregivers need practical guidance for the small moments just as much as the big ones, and that a calm evening can be adapted to fit even the busiest schedule. Through this series, he aims to provide a steady, reassuring voice that helps readers navigate the challenges of raising children with confidence and compassion, one small step at a time.</p></div></section>
+<section><div class="wrap"><div class="center"><div class="kicker">A few helpful answers</div><h2>Frequently asked questions</h2></div><div class="faq"><details><summary>Who is the author?</summary><p>The author is Joshua Mkoma.</p></details><details><summary>What is the book's subtitle?</summary><p>A Beginner's Guide to Building Good Sleep Habits.</p></details><details><summary>What series does it belong to?</summary><p>Building Good Sleep Habits — Volume 1.</p></details><details><summary>How much does it cost?</summary><p>The listed price is $9.99 USD. The purchase is completed through the official Payhip product page.</p></details></div></div></section>
+<section class="cta" id="purchase"><div class="wrap"><div class="kicker" style="color:#f0c978">Take the first step</div><h2>Make bedtime a time to look forward to.</h2><p>Explore <em>Bedtime Is Fun Time</em> and discover approachable ideas for building good sleep habits together.</p><span class="price">$9.99 USD</span><a class="btn" href="https://payhip.com/b/S29Fd">GET YOUR COPY ON PAYHIP</a><p style="font-size:13px;margin-top:16px">Secure checkout and digital delivery are handled by Payhip.</p></div></section>
 </main>
 <footer>© <span id="year"></span> Bedtime Is Fun Time by Joshua Mkoma</footer>
 <dialog class="cover-viewer" id="coverViewer" aria-label="Zoomable book cover viewer">
