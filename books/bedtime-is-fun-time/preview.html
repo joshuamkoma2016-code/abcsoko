@@ -98,9 +98,8 @@ body{background:#fffaf0}
 .decision-actions .btn{border-radius:3px;padding:17px 25px}
 .decision-visual{display:flex;align-items:center;justify-content:center}
 .cover-feature{background:#e6efe5;border-radius:48% 48% 18px 18px;padding:34px 28px 28px;min-height:520px;flex-direction:column;box-shadow:inset 0 0 0 1px #d8e5d7}
-.book3d{display:inline-block;margin:12px 18px 28px 8px}
-.book3d img{display:block;width:100%;height:auto;max-height:500px;object-fit:contain;filter:drop-shadow(12px 18px 16px rgba(16,47,42,.24))}
-.book3d img{transform:perspective(1000px) rotateY(-5deg)}}
+.book3d{display:block;width:min(100%,380px);margin:12px auto 28px;flex:0 1 auto}
+.book3d img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:drop-shadow(12px 18px 16px rgba(16,47,42,.24));transform:perspective(1000px) rotateY(-5deg)}}
 
 .cover-feature img{width:min(78%,330px);max-height:450px;object-fit:contain;filter:drop-shadow(15px 20px 18px #102f2a35)}
 .visual-caption{display:grid;text-align:center;gap:4px;margin-top:15px;color:var(--green)}
