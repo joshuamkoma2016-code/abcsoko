@@ -98,12 +98,9 @@ body{background:#fffaf0}
 .decision-actions .btn{border-radius:3px;padding:17px 25px}
 .decision-visual{display:flex;align-items:center;justify-content:center}
 .cover-feature{background:#e6efe5;border-radius:48% 48% 18px 18px;padding:34px 28px 28px;min-height:520px;flex-direction:column;box-shadow:inset 0 0 0 1px #d8e5d7}
-.book3d{position:relative;display:inline-block;isolation:isolate;perspective:1400px;transform-style:preserve-3d;margin:12px 18px 28px 8px}
-.book3d:before{content:"";position:absolute;z-index:-2;top:1.2%;right:-6.2%;width:7%;height:97%;background:repeating-linear-gradient(to bottom,#f8f0dc 0,#e5dbc4 1px,#fff8e8 2px,#eee4cf 4px);transform:skewY(2deg);border:1px solid #c9bea8;border-radius:0 4px 4px 0;box-shadow:5px 5px 8px #102f2a28}
-.book3d:after{content:"";position:absolute;z-index:-1;top:0;left:-2.8%;width:4%;height:100%;background:linear-gradient(90deg,#07172f,#19365c 45%,#07172f);transform:skewY(-2deg);border-radius:5px 0 0 5px;box-shadow:inset -2px 0 3px #ffffff35}
-.book3d img{display:block;position:relative;z-index:1;transform:perspective(1400px) rotateY(-8deg) rotateX(1deg);transform-origin:left center;border-radius:2px 3px 3px 2px;box-shadow:7px 12px 20px rgba(16,47,42,.28);transition:transform .3s ease,box-shadow .3s ease}
-.book3d:hover img{transform:perspective(1400px) rotateY(-3deg) rotateX(1deg) translateY(-4px);box-shadow:12px 17px 24px rgba(16,47,42,.32)}
-@media(max-width:760px){.book3d{margin:8px 12px 22px 4px}.book3d img{transform:perspective(1000px) rotateY(-5deg)}}
+.book3d{display:inline-block;margin:12px 18px 28px 8px}
+.book3d img{display:block;width:100%;height:auto;max-height:500px;object-fit:contain;filter:drop-shadow(12px 18px 16px rgba(16,47,42,.24))}
+.book3d img{transform:perspective(1000px) rotateY(-5deg)}}
 
 .cover-feature img{width:min(78%,330px);max-height:450px;object-fit:contain;filter:drop-shadow(15px 20px 18px #102f2a35)}
 .visual-caption{display:grid;text-align:center;gap:4px;margin-top:15px;color:var(--green)}
@@ -236,7 +233,7 @@ body{background:#fffaf0}
       <div class="decision-actions"><a class="btn" href="#stage2">CONTINUE THE JOURNEY</a></div>
     </div>
     <div class="decision-visual cover-feature">
-      <div class="book3d"><img src="/books/bedtime-is-fun-time/assets/front-cover.webp" alt="Bedtime Is Fun Time book cover by Joshua Mkoma"></div>
+      <div class="book3d"><img src="/books/bedtime-is-fun-time/assets/book-3d.jpg" alt="3D book mockup of Bedtime Is Fun Time by Joshua Mkoma"></div>
       <div class="visual-caption"><span>BUILDING GOOD SLEEP HABITS</span><strong>Volume 1</strong><small>By Joshua Mkoma</small></div>
     </div>
   </div>
@@ -277,7 +274,7 @@ body{background:#fffaf0}
     </div>
     <aside class="resource-panel">
       <div class="resource-panel-top">THE BOOK</div>
-      <div class="book3d"><img src="/books/bedtime-is-fun-time/assets/front-cover.webp" alt="Front cover of Bedtime Is Fun Time"></div>
+      <div class="book3d"><img src="/books/bedtime-is-fun-time/assets/book-3d.jpg" alt="3D book mockup of Bedtime Is Fun Time by Joshua Mkoma"></div>
       <h3>Bedtime Is Fun Time</h3>
       <p>A Beginner’s Guide to Building Good Sleep Habits</p>
       <span>JOSHUA MKOMA · VOLUME 1</span>
@@ -340,7 +337,7 @@ body{background:#fffaf0}
       </ul>
     </div>
     <div class="decision-visual purchase-cover">
-      <div class="book3d"><img src="/books/bedtime-is-fun-time/assets/front-cover.webp" alt="Bedtime Is Fun Time by Joshua Mkoma book cover"></div>
+      <div class="book3d"><img src="/books/bedtime-is-fun-time/assets/book-3d.jpg" alt="3D book mockup of Bedtime Is Fun Time by Joshua Mkoma"></div>
       <div class="purchase-caption"><b>BEDTIME IS FUN TIME</b><span>A Beginner’s Guide to Building Good Sleep Habits</span><small>Joshua Mkoma · Building Good Sleep Habits — Volume 1</small></div>
     </div>
   </div>
@@ -353,7 +350,7 @@ body{background:#fffaf0}
     <h2>What should I do next?</h2>
     <p class="final-lead">If <em>Bedtime Is Fun Time</em> is relevant to the questions you have about children’s sleep habits and everyday bedtime routines, take a moment to review the official product page.</p>
     <div class="final-book">
-      <div class="book3d"><img src="/books/bedtime-is-fun-time/assets/front-cover.webp" alt="Bedtime Is Fun Time book cover"></div>
+      <div class="book3d"><img src="/books/bedtime-is-fun-time/assets/book-3d.jpg" alt="3D book mockup of Bedtime Is Fun Time by Joshua Mkoma"></div>
       <div><span class="kicker">BY JOSHUA MKOMA</span><h3>Bedtime Is Fun Time</h3><p>A Beginner’s Guide to Building Good Sleep Habits</p><small>Building Good Sleep Habits — Volume 1</small></div>
     </div>
     <p class="final-assurance">The Payhip page is where you can review the product information and proceed with the purchase if you decide it is right for you.</p>
